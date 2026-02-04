@@ -31,7 +31,7 @@ folder `src/api` will be updated with recent NAIV design files inside `design` f
 ```typescript
 import { AxiosClient } from '@/api/AxiosClient'
 
-AxiosClient.BaseURL.instance.set(process.env.NEXT_PUBLIC_BACKEND_URL || ''); // set base url
+AxiosClient.BaseURL.instance.set(import.meta.env.BASE_URL || ''); // set base url
 ```
 
 ### How to use API Client
